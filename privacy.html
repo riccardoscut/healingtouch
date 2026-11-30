@@ -14,7 +14,8 @@
 <script>(function(){var t;try{t=localStorage.getItem('preferred-theme')}catch(e){}if(t!=='light'&&t!=='dark')t='dark';document.documentElement.dataset.theme=t;})();</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/home.css?v=2026-11-26c">
+<script src="/consent.js?v=2026-11-30a"></script>
+<link rel="stylesheet" href="/home.css?v=2026-11-30a">
 <link rel="stylesheet" href="/pages.css?v=2026-1">
 </head>
 <body class="page">
@@ -68,8 +69,9 @@
         <em>Base legal:</em> tu consentimiento (art. 6.1.a RGPD).</p>
 
         <h3>Medición y publicidad (cookies y tecnologías similares)</h3>
-        <p>Usamos el Píxel de Meta (Facebook e Instagram), Google Analytics y GoatCounter para saber cómo se usa la web, medir la eficacia de nuestros anuncios y mostrar publicidad a personas que puedan estar interesadas. Estas herramientas pueden registrar páginas visitadas, clics (por ejemplo en "Reservar" o en WhatsApp), reservas completadas, el dispositivo y una ubicación aproximada.<br>
-        <em>Base legal:</em> tu consentimiento (art. 6.1.a RGPD y art. 22.2 LSSI). Puedes retirarlo en cualquier momento (ver apartado 6).</p>
+        <p>Usamos el Píxel de Meta (Facebook e Instagram) y Google Analytics para saber cómo se usa la web, medir la eficacia de nuestros anuncios y mostrar publicidad a personas que puedan estar interesadas. Estas herramientas pueden registrar páginas visitadas, clics (por ejemplo en "Reservar" o en WhatsApp), reservas completadas, el dispositivo y una ubicación aproximada.<br>
+        <em>Base legal:</em> tu consentimiento (art. 6.1.a RGPD y art. 22.2 LSSI), que das o niegas en el aviso de cookies: estas herramientas solo se activan si aceptas. Puedes cambiar tu elección en cualquier momento (ver apartado 6).<br>
+        También usamos GoatCounter, que cuenta las visitas de forma agregada sin cookies y sin identificar a las personas; está siempre activo.</p>
 
         <p>No solicitamos datos de salud a través de la web. Por favor, no los envíes por los formularios.</p>
 
@@ -99,7 +101,9 @@
 
         <h2 id="eliminacion">6. Eliminación de datos y cookies</h2>
         <p>Para pedir que eliminemos tus datos, incluidos los asociados a nuestras páginas o anuncios en Facebook e Instagram, escribe a <a href="mailto:healingtouch@da-sign.com">healingtouch@da-sign.com</a> con el asunto "Eliminar mis datos". Responderemos en un plazo máximo de 30 días.</p>
-        <p>Puedes borrar o bloquear las cookies desde la configuración de tu navegador. Para gestionar la publicidad que ves en Meta, usa la sección "Preferencias publicitarias" de tu cuenta de Facebook o Instagram.</p>
+        <p id="cookies">Cookies que usamos, solo si las aceptas: <code>_ga</code> y <code>_ga_*</code> (Google Analytics, hasta 2 años) y <code>_fbp</code> (Píxel de Meta, 90 días). Tu elección se guarda en tu navegador (<code>cookie-consent</code>) para no volver a preguntarte.</p>
+        <p><button type="button" class="btn btn-ghost" data-cookie-settings>Cambiar mis preferencias de cookies</button></p>
+        <p>También puedes borrar o bloquear las cookies desde la configuración de tu navegador. Para gestionar la publicidad que ves en Meta, usa la sección "Preferencias publicitarias" de tu cuenta de Facebook o Instagram.</p>
     </section>
 
   <div class="doc-break" aria-hidden="true"><span class="node gut-node"><span class="anchor" data-quiet></span></span></div>
@@ -126,8 +130,9 @@
         <em>Legal basis:</em> your consent (Art. 6(1)(a) GDPR).</p>
 
         <h3>Analytics and advertising (cookies and similar technologies)</h3>
-        <p>We use the Meta Pixel (Facebook and Instagram), Google Analytics and GoatCounter to understand how the website is used, measure the effectiveness of our ads and show ads to people who may be interested. These tools may record pages visited, clicks (for example on "Book" or WhatsApp), completed bookings, your device and an approximate location.<br>
-        <em>Legal basis:</em> your consent (Art. 6(1)(a) GDPR and Art. 22.2 of the Spanish LSSI). You can withdraw it at any time (see section 6).</p>
+        <p>We use the Meta Pixel (Facebook and Instagram) and Google Analytics to understand how the website is used, measure the effectiveness of our ads and show ads to people who may be interested. These tools may record pages visited, clicks (for example on "Book" or WhatsApp), completed bookings, your device and an approximate location.<br>
+        <em>Legal basis:</em> your consent (Art. 6(1)(a) GDPR and Art. 22.2 of the Spanish LSSI), which you give or refuse in the cookie notice: these tools only load if you accept. You can change your choice at any time (see section 6).<br>
+        We also use GoatCounter, which counts visits in aggregate without cookies and without identifying anyone; it is always on.</p>
 
         <p>We do not request health data through the website. Please do not send it through the forms.</p>
 
@@ -157,7 +162,9 @@
 
         <h2 id="deletion">6. Data deletion and cookies</h2>
         <p>To ask us to delete your data, including data linked to our Facebook and Instagram pages or ads, email <a href="mailto:healingtouch@da-sign.com">healingtouch@da-sign.com</a> with the subject "Delete my data". We will reply within 30 days at most.</p>
-        <p>You can delete or block cookies in your browser settings. To manage the ads you see on Meta, use the "Ad preferences" section of your Facebook or Instagram account.</p>
+        <p id="cookies-en">Cookies we use, only if you accept them: <code>_ga</code> and <code>_ga_*</code> (Google Analytics, up to 2 years) and <code>_fbp</code> (Meta Pixel, 90 days). Your choice is stored in your browser (<code>cookie-consent</code>) so we do not ask again.</p>
+        <p><button type="button" class="btn btn-ghost" data-cookie-settings lang="en">Change my cookie preferences</button></p>
+        <p>You can also delete or block cookies in your browser settings. To manage the ads you see on Meta, use the "Ad preferences" section of your Facebook or Instagram account.</p>
     </section>
 
   <p class="back"><a class="btn btn-ghost" href="/">← Signature Healing Touch</a></p>

@@ -182,8 +182,7 @@ def page(s, other, is_root=False):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 {redirect}
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-M7C39Q6HX8"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','G-M7C39Q6HX8');</script>
+<script src="/consent.js?v=2026-11-30a"></script>
 <title>{e(s["title"])}</title>
 <meta name="description" content="{e(s["description"])}">
 <meta name="author" content="Riccardo Francescut">
@@ -207,13 +206,7 @@ def page(s, other, is_root=False):
 <script>(function(){{var t;try{{t=localStorage.getItem('preferred-theme')}}catch(e){{}}if(t!=='light'&&t!=='dark')t='dark';document.documentElement.dataset.theme=t;}})();</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/home.css?v=2026-11-26c">
-<script>
-!function(f,b,e,v,n,t,s){{if(f.fbq)return;n=f.fbq=function(){{n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)}};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
-fbq('init','1517659402723971');fbq('track','PageView');
-window.trackedEvents=window.trackedEvents||new Set();
-window.trackPixel=function(ev,p,type){{p=p||{{}};type=type||'track';if(!window.fbq)return;var k=type+':'+ev+':'+JSON.stringify(p);if(window.trackedEvents.has(k))return;fbq(type,ev,p);window.trackedEvents.add(k);}};
-</script>
+<link rel="stylesheet" href="/home.css?v=2026-11-30a">
 <noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=1517659402723971&ev=PageView&noscript=1"></noscript>
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 </head>
@@ -312,7 +305,7 @@ window.trackPixel=function(ev,p,type){{p=p||{{}};type=type||'track';if(!window.f
     <span class="word foot-word" role="img" aria-label="Signature Healing Touch"></span>
     <p>{e(s["footer_line"])}</p>
     <p class="quote">{e(s["quote"])}</p>
-    <p class="small">© <span data-year>2026</span> {e(s["copyright"])} · <a href="/privacy.html">{e(s["privacy"])}</a> · <a href="{other_url}" hreflang="{other["lang"]}" data-lang="{other["lang"]}">{other["lang"].upper()}</a></p>
+    <p class="small">© <span data-year>2026</span> {e(s["copyright"])} · <a href="/privacy.html">{e(s["privacy"])}</a> · <a href="/privacy.html#cookies" data-cookie-settings>{e(s["cookies"])}</a> · <a href="{other_url}" hreflang="{other["lang"]}" data-lang="{other["lang"]}">{other["lang"].upper()}</a></p>
   </footer>
 </section>
 </main>

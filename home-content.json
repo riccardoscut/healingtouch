@@ -148,7 +148,7 @@
     ],
     "ask": "Ask availability",
     "book_prefix": "Book",
-    "offers": "Pay in cash −20% · in crypto −40% (BTC or ADA)",
+    "offers": "Pay in cash −20% · in crypto −40%",
     "treatments": {
       "detox": {
         "name1": "Executive",
@@ -275,7 +275,7 @@
       ],
       [
         "How can I pay?",
-        "In person, on the day of your session. Booking online costs nothing: your card is only kept as a guarantee. Free cancellation up to 24 hours before. On single sessions, paying in cash saves 20% and paying in crypto (BTC or ADA) saves 40%. Session packs are paid online by card."
+        "In person, on the day of your session. Booking online costs nothing: your card is only kept as a guarantee. Free cancellation up to 24 hours before. On single sessions, paying in cash saves 20% and paying in crypto saves 40%: ask me for details. Session packs are paid online by card."
       ],
       [
         "How does the Step-Up Challenge work?",
@@ -298,6 +298,7 @@
     "footer_line": "Foot reflexology in Barcelona",
     "quote": "“The feet are the mirror of the body. Through the feet, we can reach the whole.” — Eunice Ingham",
     "privacy": "Privacy",
+    "cookies": "Cookie settings",
     "copyright": "Signature Healing Touch",
     "bar_book": "Book",
     "form": {
@@ -504,7 +505,7 @@
     ],
     "ask": "Consultar disponibilidad",
     "book_prefix": "Reservar",
-    "offers": "Pago en efectivo −20% · en cripto −40% (BTC o ADA)",
+    "offers": "Pago en efectivo −20% · en cripto −40%",
     "treatments": {
       "detox": {
         "name1": "Executive",
@@ -631,7 +632,7 @@
       ],
       [
         "¿Cómo puedo pagar?",
-        "En persona, el día de tu sesión. Reservar online no cuesta nada: tu tarjeta queda solo como garantía. Cancelación gratuita hasta 24 horas antes. En las sesiones sueltas, pagando en efectivo ahorras un 20% y en cripto (BTC o ADA) un 40%. Los packs de sesiones se pagan online con tarjeta."
+        "En persona, el día de tu sesión. Reservar online no cuesta nada: tu tarjeta queda solo como garantía. Cancelación gratuita hasta 24 horas antes. En las sesiones sueltas, pagando en efectivo ahorras un 20% y en cripto un 40%: pídeme más información. Los packs de sesiones se pagan online con tarjeta."
       ],
       [
         "¿Cómo funciona el Step-Up Challenge?",
@@ -654,6 +655,7 @@
     "footer_line": "Reflexología podal en Barcelona",
     "quote": "“Los pies son el espejo del cuerpo. A través de los pies podemos llegar al todo.” — Eunice Ingham",
     "privacy": "Privacidad",
+    "cookies": "Configurar cookies",
     "copyright": "Signature Healing Touch",
     "bar_book": "Reservar",
     "form": {
