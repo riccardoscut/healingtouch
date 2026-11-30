@@ -41,7 +41,7 @@ Where sessions take place:
 - **SLK Alkalina centre**: a treatment room Riccardo rents, Carrer de Sardenya 371, 08025 Barcelona. The address is public (confirmed 22/11/2026): shown on the home "Find the studio" section, in the FAQ and in the schema.org address; use the same NAP on Google Business Profile.
 - **Private space by arrangement**: for friends and Airbnb Experiences guests. Never publish its address.
 
-Booking and payment flow (24/11/2026): every treatment opens its Cal.com calendar (Executive Detox, Balance, Personalized Reflexology, Athlete Recovery, Headfirst Massage, Pure Body, Signature Ritual); packs 3+1 use Stripe payment links; then `thank-you.html`. Direct contact via WhatsApp, Instagram (@SignatureHealingTouch) and email.
+Booking and payment flow (24/11/2026): every treatment opens its Cal.com calendar (Executive Detox, Balance, Personalized Reflexology, Athlete Recovery, Headfirst Massage, Pure Body, Signature Ritual); packs 3+1 use Stripe payment links; then `thank-you.html`. Cal.com does not charge at booking (30/11/2026): Stripe only saves the card as a no-show guarantee (€0 authorisation, full price charged for a no-show without 1 day notice; free cancellation up to 24 h). Sessions are paid in person, so the cash/crypto/Step-Up discounts apply. Studio name everywhere: SLK Alkalina (Cal.com had "SLK - Natura Herboristeria", Riccardo fixes it). Direct contact via WhatsApp, Instagram (@SignatureHealingTouch) and email.
 Pending (Riccardo): one Stripe "customer chooses what to pay" link to replace some or all of the Stripe links (which ones: not decided yet). The Stripe pack pages say 1 year (confirmed by Riccardo 30/11/2026).
 
 ## Capabilities and Constraints
