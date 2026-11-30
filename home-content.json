@@ -185,7 +185,7 @@
         ],
         "lead": "Some sessions deserve more time and attention. We talk first, then I tailor the session to you.",
         "name1": "Personalized",
-        "name2": "Signature",
+        "name2": "Reflexology",
         "text": "We start with a short chat about you and what you'd like from the session. Then “The 3 Ways of Purification” and a slower, focused phase on the areas of the foot we choose together."
       },
       "headfirst": {
@@ -221,7 +221,7 @@
     "packs_instead": "instead of",
     "packs": [
       [
-        "Personalized Signature",
+        "Personalized Reflexology",
         "A longer, personalised session to repeat over time."
       ],
       [
@@ -541,7 +541,7 @@
         ],
         "lead": "Algunas sesiones merecen más tiempo y atención. Primero hablamos y luego adapto la sesión a ti.",
         "name1": "Personalized",
-        "name2": "Signature",
+        "name2": "Reflexology",
         "text": "Empezamos con una breve charla sobre ti y lo que buscas en la sesión. Luego “Las 3 Vías de Purificación” y una fase más lenta y centrada en las zonas del pie que elegimos juntos."
       },
       "headfirst": {
@@ -577,7 +577,7 @@
     "packs_instead": "en lugar de",
     "packs": [
       [
-        "Personalized Signature",
+        "Personalized Reflexology",
         "Una sesión más larga y personalizada, para repetir en el tiempo."
       ],
       [

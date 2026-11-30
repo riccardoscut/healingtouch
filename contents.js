@@ -42,7 +42,7 @@ window.siteContent = {
       // Make sure that this ID is the same as the cal.com URL (cal.com/signaturehealingtouch/$ID)
       "id": "reflexology-foot-massage-1-hour-30-min",
       "category": "Reflexology Essentials",
-      "title": "Signature Reflexology Massage",
+      "title": "Personalized Reflexology Massage",
       "duration": "1 hour 30 min",
       "price": 70,
       "description": "<p><strong>\"This powerful reflexology treatment is for people living with chronic pain, long‑term discomfort or diagnosed conditions who want a focused, therapeutic approach to their health, not just a relaxing massage.\"</strong></p><p>First, we move through the <strong>\"3 Ways of Purification\"</strong>, awakening key reflex points and meridians in the feet to stimulate the body's natural detox pathways and encourage a general cleansing from within.</p><p>Then, a deep and intense reflexology phase works directly on points linked to your specific issues, using strong pressure to meet the pain and create space for release. This unique combination promotes profound healing and a grounded sense of relaxation, helping to correct underlying imbalances and support your overall well‑being.</p>"
@@ -98,7 +98,7 @@ window.testimonials = [
     "month": "June",
     "year": "2026",
     "rating": 5,
-    "type": "Personalized Signature",
+    "type": "Personalized Reflexology",
     "highlighted": false
   },
   {
@@ -108,7 +108,7 @@ window.testimonials = [
     "month": "May",
     "year": "2024",
     "rating": 5,
-    "type": "Personalized Signature",
+    "type": "Personalized Reflexology",
     "highlighted": false
   },
   {
@@ -118,7 +118,7 @@ window.testimonials = [
     "month": "June",
     "year": "2022",
     "rating": 5,
-    "type": "Personalized Signature",
+    "type": "Personalized Reflexology",
     "highlighted": false
   },
   {
@@ -128,7 +128,7 @@ window.testimonials = [
     "month": "June",
     "year": "2021",
     "rating": 5,
-    "type": "Personalized Signature",
+    "type": "Personalized Reflexology",
     "highlighted": false
   },
   {
@@ -148,7 +148,7 @@ window.testimonials = [
     "month": "September",
     "year": "2023",
     "rating": 5,
-    "type": "Personalized Signature",
+    "type": "Personalized Reflexology",
     "highlighted": true
   },
   {
@@ -158,7 +158,7 @@ window.testimonials = [
     "month": "May",
     "year": "2025",
     "rating": 5,
-    "type": "Personalized Signature",
+    "type": "Personalized Reflexology",
     "highlighted": false
   },
   {
@@ -168,7 +168,7 @@ window.testimonials = [
     "month": "April",
     "year": "2025",
     "rating": 5,
-    "type": "Personalized Signature",
+    "type": "Personalized Reflexology",
     "highlighted": false
   },
   {
@@ -178,7 +178,7 @@ window.testimonials = [
     "month": "April",
     "year": "2025",
     "rating": 5,
-    "type": "Personalized Signature",
+    "type": "Personalized Reflexology",
     "highlighted": false
   },
   {
@@ -188,7 +188,7 @@ window.testimonials = [
     "month": "March",
     "year": "2025",
     "rating": 5,
-    "type": "Personalized Signature",
+    "type": "Personalized Reflexology",
     "highlighted": false
   },
   {
@@ -198,7 +198,7 @@ window.testimonials = [
     "month": "February",
     "year": "2025",
     "rating": 5,
-    "type": "Personalized Signature",
+    "type": "Personalized Reflexology",
     "highlighted": false
   },
   {
@@ -208,7 +208,7 @@ window.testimonials = [
     "month": "May",
     "year": "2023",
     "rating": 4,
-    "type": "Personalized Signature",
+    "type": "Personalized Reflexology",
     "highlighted": false
   },
   {
@@ -218,7 +218,7 @@ window.testimonials = [
     "month": "February",
     "year": "2023",
     "rating": 5,
-    "type": "Personalized Signature",
+    "type": "Personalized Reflexology",
     "highlighted": false
   },
   {
@@ -228,7 +228,7 @@ window.testimonials = [
     "month": "January",
     "year": "2020",
     "rating": 5,
-    "type": "Personalized Signature",
+    "type": "Personalized Reflexology",
     "highlighted": false
   },
   {
@@ -238,7 +238,7 @@ window.testimonials = [
     "month": "July",
     "year": "2020",
     "rating": 5,
-    "type": "Personalized Signature",
+    "type": "Personalized Reflexology",
     "highlighted": false
   },
   {
@@ -248,7 +248,7 @@ window.testimonials = [
     "month": "June",
     "year": "2024",
     "rating": 5,
-    "type": "Personalized Signature",
+    "type": "Personalized Reflexology",
     "highlighted": false
   },
   {
@@ -258,7 +258,7 @@ window.testimonials = [
     "month": "July",
     "year": "2023",
     "rating": 4,
-    "type": "Personalized Signature",
+    "type": "Personalized Reflexology",
     "highlighted": false
   },
   {
@@ -268,7 +268,7 @@ window.testimonials = [
     "month": "June",
     "year": "2024",
     "rating": 5,
-    "type": "Personalized Signature",
+    "type": "Personalized Reflexology",
     "highlighted": false
   },
   {
@@ -288,7 +288,7 @@ window.testimonials = [
     "month": "July",
     "year": "2022",
     "rating": 5,
-    "type": "Personalized Signature",
+    "type": "Personalized Reflexology",
     "highlighted": false
   },
   {
@@ -298,7 +298,7 @@ window.testimonials = [
     "month": "March",
     "year": "2025",
     "rating": 5,
-    "type": "Personalized Signature",
+    "type": "Personalized Reflexology",
     "highlighted": false
   },
   {
@@ -308,7 +308,7 @@ window.testimonials = [
     "month": "September",
     "year": "2025",
     "rating": 5,
-    "type": "Personalized Signature",
+    "type": "Personalized Reflexology",
     "highlighted": false
   },
   {
@@ -318,7 +318,7 @@ window.testimonials = [
     "month": "March",
     "year": "2022",
     "rating": 5,
-    "type": "Personalized Signature",
+    "type": "Personalized Reflexology",
     "highlighted": false
   },
   {
@@ -328,7 +328,7 @@ window.testimonials = [
     "month": "February",
     "year": "2020",
     "rating": 5,
-    "type": "Personalized Signature",
+    "type": "Personalized Reflexology",
     "highlighted": false
   },
   {
@@ -338,7 +338,7 @@ window.testimonials = [
     "month": "October",
     "year": "2025",
     "rating": 5,
-    "type": "Personalized Signature",
+    "type": "Personalized Reflexology",
     "highlighted": false
   },
   {
@@ -348,7 +348,7 @@ window.testimonials = [
     "month": "March",
     "year": "2020",
     "rating": 5,
-    "type": "Personalized Signature",
+    "type": "Personalized Reflexology",
     "highlighted": false
   },
   {
@@ -358,7 +358,7 @@ window.testimonials = [
     "month": "December",
     "year": "2025",
     "rating": 5,
-    "type": "Personalized Signature",
+    "type": "Personalized Reflexology",
     "highlighted": false
   },
   {
@@ -368,7 +368,7 @@ window.testimonials = [
     "month": "April",
     "year": "2026",
     "rating": 5,
-    "type": "Personalized Signature",
+    "type": "Personalized Reflexology",
     "highlighted": true
   },
   {
@@ -378,7 +378,7 @@ window.testimonials = [
     "month": "December",
     "year": "2019",
     "rating": 5,
-    "type": "Personalized Signature",
+    "type": "Personalized Reflexology",
     "highlighted": false
   },
 ];
