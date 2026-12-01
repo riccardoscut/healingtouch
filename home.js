@@ -12,6 +12,8 @@
 
   /* ---------- tracking helper (Meta Pixel helper defined in <head>) ---------- */
   function track(ev, params, type) { if (typeof window.trackPixel === 'function') window.trackPixel(ev, params || {}, type || 'track'); }
+  /* GoatCounter: cookieless, aggregated click counts for every visitor (no consent needed) */
+  function gc(name, title) { try { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: 'click-' + name, title: title, event: true }); } catch (e) {} }
 
   /* ---------- hero: situations in random order (one on each visit; the logo shows another one) ---------- */
   /* slides come from home-content.json: the page's own language plus the extra languages in slide_langs (lang attribute set);
@@ -242,10 +244,10 @@
       track('booking_button_clicked', { content_name: b.dataset.service || '', content_category: 'Service Interest' }, 'trackCustom');
     });
   });
-  $$('a[href*="wa.me"]').forEach(function (a) { a.addEventListener('click', function () { track('Contact', { contact_method: 'WhatsApp' }); track('whatsapp_click', {}, 'trackCustom'); }); });
-  $$('a[href*="instagram.com"]').forEach(function (a) { a.addEventListener('click', function () { track('Contact', { contact_method: 'Instagram' }); track('instagram_click', {}, 'trackCustom'); }); });
-  $$('a[href^="mailto:"]').forEach(function (a) { a.addEventListener('click', function () { track('Contact', { contact_method: 'Email' }); track('email_click', {}, 'trackCustom'); }); });
-  $$('[data-cal-link]').forEach(function (a) { a.addEventListener('click', function () { track('Schedule', { scheduling_provider: 'Cal.com' }); track('cal_opened', {}, 'trackCustom'); }); });
+  $$('a[href*="wa.me"]').forEach(function (a) { a.addEventListener('click', function () { track('Contact', { contact_method: 'WhatsApp' }); track('whatsapp_click', {}, 'trackCustom'); gc('whatsapp', 'WhatsApp'); }); });
+  $$('a[href*="instagram.com"]').forEach(function (a) { a.addEventListener('click', function () { track('Contact', { contact_method: 'Instagram' }); track('instagram_click', {}, 'trackCustom'); gc('instagram', 'Instagram'); }); });
+  $$('a[href^="mailto:"]').forEach(function (a) { a.addEventListener('click', function () { track('Contact', { contact_method: 'Email' }); track('email_click', {}, 'trackCustom'); gc('email', 'Email'); }); });
+  $$('[data-cal-link]').forEach(function (a) { a.addEventListener('click', function () { track('Schedule', { scheduling_provider: 'Cal.com' }); track('cal_opened', {}, 'trackCustom'); gc('booking', 'Booking (Cal.com)'); }); });
 
   /* ---------- reviews (real testimonials from contents.js) ---------- */
   var mo = { January: 1, February: 2, March: 3, April: 4, May: 5, June: 6, July: 7, August: 8, September: 9, October: 10, November: 11, December: 12 };
