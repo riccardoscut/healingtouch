@@ -227,12 +227,22 @@
   /* ---------- booking: Cal.com popup for every treatment (namespaces read from the buttons); packs use Stripe links ---------- */
   var CAL = [];
   $$('[data-cal-namespace]').forEach(function (b) { if (CAL.indexOf(b.dataset.calNamespace) < 0) CAL.push(b.dataset.calNamespace); });
+  /* one Lead per session, shared with thank-you.html so a redirect never counts the same booking twice */
+  function bookingDone(id) {
+    var fired = null; try { fired = sessionStorage.getItem('leadEventFired'); } catch (e) {}
+    gc('booking-confirmed', 'Booking confirmed (Cal.com)');
+    if (fired) return;
+    track('Lead', { content_name: 'Cal.com Booking Confirmed', content_category: id, value: 1.0, currency: 'EUR' });
+    if (window.fbq) { try { sessionStorage.setItem('leadEventFired', 'true'); } catch (e) {} }
+  }
   function initCal() {
     if (!window.Cal) return false;
     CAL.forEach(function (id) {
       try {
         window.Cal('init', id, { origin: 'https://cal.com' });
         window.Cal.ns[id]('ui', { cssVarsPerTheme: { light: { 'cal-brand': '#755A92' }, dark: { 'cal-brand': '#E4E4BC' } }, hideEventTypeDetails: false, layout: 'month_view' });
+        /* booking confirmed inside the popup → Meta Lead (only with cookie consent) + cookieless GoatCounter count */
+        window.Cal.ns[id]('on', { action: 'bookingSuccessfulV2', callback: function () { bookingDone(id); } });
       } catch (e) {}
     });
     return true;
