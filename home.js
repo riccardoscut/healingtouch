@@ -254,7 +254,32 @@
       track('booking_button_clicked', { content_name: b.dataset.service || '', content_category: 'Service Interest' }, 'trackCustom');
     });
   });
-  $$('a[href*="wa.me"]').forEach(function (a) { a.addEventListener('click', function () { track('Contact', { contact_method: 'WhatsApp' }); track('whatsapp_click', {}, 'trackCustom'); gc('whatsapp', 'WhatsApp'); }); });
+  /* ---------- WhatsApp: pre-filled message that says where the visitor came from ("ref") ----------
+     ref = utm_campaign[-utm_content] from the ad link (kept for the whole visit in sessionStorage),
+     otherwise "meta" (fbclid), "ig" / "fb" / "google" (referrer) or "web". Riccardo reads it in the chat. */
+  var REF = (function () {
+    var q = new URLSearchParams(location.search), c = q.get('utm_campaign'), t = q.get('utm_content'), r = '';
+    if (c) r = c + (t ? '-' + t : ''); else if (q.get('fbclid')) r = 'meta';
+    try { if (r) sessionStorage.setItem('sht-ref', r); else r = sessionStorage.getItem('sht-ref') || ''; } catch (e) {}
+    if (!r) { var d = document.referrer; r = /instagram\./.test(d) ? 'ig' : /facebook\.|\/\/fb\./.test(d) ? 'fb' : /google\./.test(d) ? 'google' : 'web'; }
+    return r.replace(/[^\w-]/g, '').slice(0, 40) || 'web';
+  })();
+  /* short code Riccardo reads at the end of the message: #1S = campaign C001 + StepUp, #W = website, #I/#F/#G = Instagram/Facebook/Google, #M = Meta ad without tags */
+  var CODE = (function () {
+    var m = { web: 'W', ig: 'I', fb: 'F', google: 'G', meta: 'M', 'C003-caminamas': '3M' }; if (m[REF]) return m[REF];
+    var x = /^C0*(\d+)(?:-([a-z]))?/i.exec(REF); return x ? x[1] + (x[2] || '').toUpperCase() : 'W';
+  })();
+  function waHref(a) {
+    var es = (root.lang || 'en').slice(0, 2) === 'es';
+    var b = a.closest('.actions'), bk = b && b.querySelector('[data-book]'), svc = bk ? bk.dataset.service : '';
+    var msg = es ? '¡Hola Riccardo! 😊 ' + (svc ? 'Me apetece probar el ' + svc + '. ¿Qué días tienes libres?' : 'He visto tu web y me gustaría saber un poco más. ¿Me cuentas?')
+                 : 'Hi Riccardo! 😊 ' + (svc ? "I'd love to try the " + svc + '. Which days are you free?' : "I saw your website and I'd love to know a bit more. Can you tell me?");
+    return 'https://wa.me/34652952566?text=' + encodeURIComponent(msg + '\n#' + CODE);
+  }
+  $$('a[href*="wa.me"]').forEach(function (a) { a.href = waHref(a); });
+  /* links added or changed later (hero, mobile bar) get the message at click time */
+  document.addEventListener('click', function (ev) { var a = ev.target.closest && ev.target.closest('a[href*="wa.me"]'); if (a) a.href = waHref(a); }, true);
+  $$('a[href*="wa.me"]').forEach(function (a) { a.addEventListener('click', function () { track('Contact', { contact_method: 'WhatsApp', content_name: REF }); track('whatsapp_click', { ref: REF }, 'trackCustom'); gc('whatsapp', 'WhatsApp'); gc('whatsapp-' + REF, 'WhatsApp · ' + REF); }); });
   $$('a[href*="instagram.com"]').forEach(function (a) { a.addEventListener('click', function () { track('Contact', { contact_method: 'Instagram' }); track('instagram_click', {}, 'trackCustom'); gc('instagram', 'Instagram'); }); });
   $$('a[href^="mailto:"]').forEach(function (a) { a.addEventListener('click', function () { track('Contact', { contact_method: 'Email' }); track('email_click', {}, 'trackCustom'); gc('email', 'Email'); }); });
   $$('[data-cal-link]').forEach(function (a) { a.addEventListener('click', function () { track('Schedule', { scheduling_provider: 'Cal.com' }); track('cal_opened', {}, 'trackCustom'); gc('booking', 'Booking (Cal.com)'); }); });
